@@ -1,5 +1,5 @@
 import cv2
-#anhtoanedit
+#anhtoanedimlklt
 # Đường dẫn video của bạn
 video_path = r"D:\Doan2\hinhthap_top.mp4"
 cap = cv2.VideoCapture(video_path)
